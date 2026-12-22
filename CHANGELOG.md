@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.9.1 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Anyio and certifi to their CVE-fixed releases
+  ([`e65d57d`](https://github.com/celine-eu/rec-registry/commit/e65d57d9da2c1b9693ad89f9b8b55112c56e989d))
+
+
 ## v1.9.0 (2026-11-02)
 
 ### Features
